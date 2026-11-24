@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\Calculadora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C76BCF4-66D0-0B01-7205-3C47D52380B7}|Calculadora\\Aplicacion.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\calculadora\\calculadora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C76BCF4-66D0-0B01-7205-3C47D52380B7}|Calculadora\\Aplicacion.csproj|solutionrelative:calculadora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C4A82F-7EBF-4F7A-C2DE-6C2AB2631131}|Funciones\\Funciones.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\calculadora\\funciones\\operaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C4A82F-7EBF-4F7A-C2DE-6C2AB2631131}|Funciones\\Funciones.csproj|solutionrelative:funciones\\operaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79C4A82F-7EBF-4F7A-C2DE-6C2AB2631131}|Funciones\\Funciones.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\calculadora\\funciones\\ingresos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79C4A82F-7EBF-4F7A-C2DE-6C2AB2631131}|Funciones\\Funciones.csproj|solutionrelative:funciones\\ingresos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ingresos.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\Calculadora\\Funciones\\Ingresos.cs",
+              "RelativeDocumentMoniker": "Funciones\\Ingresos.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\Calculadora\\Funciones\\Ingresos.cs",
+              "RelativeToolTip": "Funciones\\Ingresos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T19:35:14.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Operaciones.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\Calculadora\\Funciones\\Operaciones.cs",
+              "RelativeDocumentMoniker": "Funciones\\Operaciones.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\Calculadora\\Funciones\\Operaciones.cs",
+              "RelativeToolTip": "Funciones\\Operaciones.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAwwCsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T19:26:04.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\Calculadora\\Calculadora\\Program.cs",
+              "RelativeDocumentMoniker": "Calculadora\\Program.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\Calculadora\\Calculadora\\Program.cs",
+              "RelativeToolTip": "Calculadora\\Program.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAgwD0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-18T19:15:40.288Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
