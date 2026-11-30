@@ -1,0 +1,13 @@
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\bin\Debug\net10.0\Centralita.deps.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\bin\Debug\net10.0\Centralita.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\bin\Debug\net10.0\Centralita.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\obj\Debug\net10.0\Centralita.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\obj\Debug\net10.0\Centralita.AssemblyInfoInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\obj\Debug\net10.0\Centralita.AssemblyInfo.cs
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\obj\Debug\net10.0\Centralita.csproj.CoreCompileInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\obj\Debug\net10.0\Centralita.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\obj\Debug\net10.0\refint\Centralita.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\obj\Debug\net10.0\Centralita.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\obj\Debug\net10.0\ref\Centralita.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\obj\Debug\net10.0\Centralita.csproj.Up2Date
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\CentralTelefonica\Centralita\obj\Debug\net10.0\Centralita.sourcelink.json

@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\TP_SistemaPuntos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3A0C486-A6F2-457E-A35B-A1D7F1321C7D}|LogicaPuntos\\LogicaPuntos.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\tp_sistemapuntos\\logicapuntos\\puntosjugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3A0C486-A6F2-457E-A35B-A1D7F1321C7D}|LogicaPuntos\\LogicaPuntos.csproj|solutionrelative:logicapuntos\\puntosjugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C6105D-00CB-474C-B352-CEB0894283E7}|TP_SistemaPuntos\\TP_SistemaPuntos.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\tp_sistemapuntos\\tp_sistemapuntos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C6105D-00CB-474C-B352-CEB0894283E7}|TP_SistemaPuntos\\TP_SistemaPuntos.csproj|solutionrelative:tp_sistemapuntos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PuntosJugador.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\TP_SistemaPuntos\\LogicaPuntos\\PuntosJugador.cs",
+              "RelativeDocumentMoniker": "LogicaPuntos\\PuntosJugador.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\TP_SistemaPuntos\\LogicaPuntos\\PuntosJugador.cs",
+              "RelativeToolTip": "LogicaPuntos\\PuntosJugador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T18:40:31.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\TP_SistemaPuntos\\TP_SistemaPuntos\\Program.cs",
+              "RelativeDocumentMoniker": "TP_SistemaPuntos\\Program.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\TP_SistemaPuntos\\TP_SistemaPuntos\\Program.cs",
+              "RelativeToolTip": "TP_SistemaPuntos\\Program.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAwwCEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T18:39:45.286Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

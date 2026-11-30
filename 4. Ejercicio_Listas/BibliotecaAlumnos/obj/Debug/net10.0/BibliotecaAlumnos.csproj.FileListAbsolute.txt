@@ -1,0 +1,12 @@
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\bin\Debug\net10.0\BibliotecaAlumnos.deps.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\bin\Debug\net10.0\BibliotecaAlumnos.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\bin\Debug\net10.0\BibliotecaAlumnos.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\obj\Debug\net10.0\BibliotecaAlumnos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\obj\Debug\net10.0\BibliotecaAlumnos.AssemblyInfoInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\obj\Debug\net10.0\BibliotecaAlumnos.AssemblyInfo.cs
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\obj\Debug\net10.0\BibliotecaAlumnos.csproj.CoreCompileInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\obj\Debug\net10.0\BibliotecaAlumnos.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\obj\Debug\net10.0\refint\BibliotecaAlumnos.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\obj\Debug\net10.0\BibliotecaAlumnos.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\obj\Debug\net10.0\ref\BibliotecaAlumnos.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\BibliotecaAlumnos\obj\Debug\net10.0\Bibliote.03C2E6D3.Up2Date

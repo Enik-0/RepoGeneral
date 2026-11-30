@@ -1,0 +1,18 @@
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\bin\Debug\net10.0\Sistema de Alumnos.exe
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\bin\Debug\net10.0\Sistema de Alumnos.deps.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\bin\Debug\net10.0\Sistema de Alumnos.runtimeconfig.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\bin\Debug\net10.0\Sistema de Alumnos.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\bin\Debug\net10.0\Sistema de Alumnos.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\bin\Debug\net10.0\BibliotecaAlumnos.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\bin\Debug\net10.0\BibliotecaAlumnos.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\Sistema de Alumnos.csproj.AssemblyReference.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\Sistema de Alumnos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\Sistema de Alumnos.AssemblyInfoInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\Sistema de Alumnos.AssemblyInfo.cs
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\Sistema de Alumnos.csproj.CoreCompileInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\Sistema .5C6EA68B.Up2Date
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\Sistema de Alumnos.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\refint\Sistema de Alumnos.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\Sistema de Alumnos.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\Sistema de Alumnos.genruntimeconfig.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Sistema de Alumnos\obj\Debug\net10.0\ref\Sistema de Alumnos.dll

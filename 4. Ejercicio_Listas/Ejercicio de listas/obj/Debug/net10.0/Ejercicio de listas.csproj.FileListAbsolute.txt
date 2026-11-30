@@ -1,0 +1,15 @@
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\bin\Debug\net10.0\Ejercicio de listas.exe
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\bin\Debug\net10.0\Ejercicio de listas.deps.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\bin\Debug\net10.0\Ejercicio de listas.runtimeconfig.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\bin\Debug\net10.0\Ejercicio de listas.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\bin\Debug\net10.0\Ejercicio de listas.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\obj\Debug\net10.0\Ejercicio de listas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\obj\Debug\net10.0\Ejercicio de listas.AssemblyInfoInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\obj\Debug\net10.0\Ejercicio de listas.AssemblyInfo.cs
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\obj\Debug\net10.0\Ejercicio de listas.csproj.CoreCompileInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\obj\Debug\net10.0\Ejercicio de listas.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\obj\Debug\net10.0\refint\Ejercicio de listas.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\obj\Debug\net10.0\Ejercicio de listas.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\obj\Debug\net10.0\Ejercicio de listas.genruntimeconfig.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\obj\Debug\net10.0\ref\Ejercicio de listas.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas\obj\Debug\net10.0\Ejercici.27694866.Up2Date

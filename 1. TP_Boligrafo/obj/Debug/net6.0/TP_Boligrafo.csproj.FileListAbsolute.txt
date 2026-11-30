@@ -1,0 +1,30 @@
+C:\Users\Eni\Desktop\TP_Boligrafo\bin\Debug\net6.0\TP_Boligrafo.exe
+C:\Users\Eni\Desktop\TP_Boligrafo\bin\Debug\net6.0\TP_Boligrafo.deps.json
+C:\Users\Eni\Desktop\TP_Boligrafo\bin\Debug\net6.0\TP_Boligrafo.runtimeconfig.json
+C:\Users\Eni\Desktop\TP_Boligrafo\bin\Debug\net6.0\TP_Boligrafo.dll
+C:\Users\Eni\Desktop\TP_Boligrafo\bin\Debug\net6.0\TP_Boligrafo.pdb
+C:\Users\Eni\Desktop\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eni\Desktop\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.AssemblyInfoInputs.cache
+C:\Users\Eni\Desktop\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.AssemblyInfo.cs
+C:\Users\Eni\Desktop\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.csproj.CoreCompileInputs.cache
+C:\Users\Eni\Desktop\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.dll
+C:\Users\Eni\Desktop\TP_Boligrafo\obj\Debug\net6.0\refint\TP_Boligrafo.dll
+C:\Users\Eni\Desktop\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.pdb
+C:\Users\Eni\Desktop\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.genruntimeconfig.cache
+C:\Users\Eni\Desktop\TP_Boligrafo\obj\Debug\net6.0\ref\TP_Boligrafo.dll
+C:\Users\Eni\Desktop\TP_Boligrafo\obj\Debug\net6.0\TP_Bolig.1F0DCC9B.Up2Date
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\bin\Debug\net6.0\TP_Boligrafo.exe
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\bin\Debug\net6.0\TP_Boligrafo.deps.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\bin\Debug\net6.0\TP_Boligrafo.runtimeconfig.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\bin\Debug\net6.0\TP_Boligrafo.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\bin\Debug\net6.0\TP_Boligrafo.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.AssemblyInfoInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.AssemblyInfo.cs
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.csproj.CoreCompileInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\obj\Debug\net6.0\refint\TP_Boligrafo.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\obj\Debug\net6.0\TP_Boligrafo.genruntimeconfig.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\obj\Debug\net6.0\ref\TP_Boligrafo.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\TP_Boligrafo\obj\Debug\net6.0\TP_Bolig.1F0DCC9B.Up2Date

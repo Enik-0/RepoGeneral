@@ -1,0 +1,15 @@
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\bin\Debug\net10.0\Ejercicio de listas 2.exe
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\bin\Debug\net10.0\Ejercicio de listas 2.deps.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\bin\Debug\net10.0\Ejercicio de listas 2.runtimeconfig.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\bin\Debug\net10.0\Ejercicio de listas 2.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\bin\Debug\net10.0\Ejercicio de listas 2.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\obj\Debug\net10.0\Ejercicio de listas 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\obj\Debug\net10.0\Ejercicio de listas 2.AssemblyInfoInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\obj\Debug\net10.0\Ejercicio de listas 2.AssemblyInfo.cs
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\obj\Debug\net10.0\Ejercicio de listas 2.csproj.CoreCompileInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\obj\Debug\net10.0\Ejercicio de listas 2.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\obj\Debug\net10.0\refint\Ejercicio de listas 2.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\obj\Debug\net10.0\Ejercicio de listas 2.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\obj\Debug\net10.0\Ejercicio de listas 2.genruntimeconfig.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\obj\Debug\net10.0\ref\Ejercicio de listas 2.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\Ejercicio de listas\Ejercicio de listas 2\obj\Debug\net10.0\Ejercici.134AA48E.Up2Date
