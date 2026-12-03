@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfAlumno xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Alumno>
+    <Legajo>1</Legajo>
+    <Nombre>Juan</Nombre>
+    <Apellido>Perez</Apellido>
+    <Nota>8</Nota>
+  </Alumno>
+  <Alumno>
+    <Legajo>2</Legajo>
+    <Nombre>María</Nombre>
+    <Apellido>Gómez</Apellido>
+    <Nota>9</Nota>
+  </Alumno>
+  <Alumno>
+    <Legajo>3</Legajo>
+    <Nombre>Pedro</Nombre>
+    <Apellido>Rodríguez</Apellido>
+    <Nota>7</Nota>
+  </Alumno>
+  <Alumno>
+    <Legajo>4</Legajo>
+    <Nombre>Ana</Nombre>
+    <Apellido>Martínez</Apellido>
+    <Nota>10</Nota>
+  </Alumno>
+  <Alumno>
+    <Legajo>4</Legajo>
+    <Nombre>Anita</Nombre>
+    <Apellido>Lopez</Apellido>
+    <Nota>3</Nota>
+  </Alumno>
+</ArrayOfAlumno>
