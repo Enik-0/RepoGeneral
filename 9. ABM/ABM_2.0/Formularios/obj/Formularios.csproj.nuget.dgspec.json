@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\Formularios.csproj": {}
+    "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\Formularios.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Clases\\Clases.csproj": {
+    "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\Clases.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Clases\\Clases.csproj",
+        "projectUniqueName": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\Clases.csproj",
         "projectName": "Clases",
-        "projectPath": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Clases\\Clases.csproj",
+        "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\Clases.csproj",
         "packagesPath": "C:\\Users\\Eni\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Clases\\obj\\",
+        "outputPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Eni\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -47,6 +47,12 @@
         "net8.0": {
           "framework": "net8.0",
           "targetAlias": "net8.0",
+          "dependencies": {
+            "MySql.Data": {
+              "target": "Package",
+              "version": "[26.10.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -67,14 +73,14 @@
         }
       }
     },
-    "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\Formularios.csproj": {
+    "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\Formularios.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\Formularios.csproj",
+        "projectUniqueName": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\Formularios.csproj",
         "projectName": "Formularios",
-        "projectPath": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\Formularios.csproj",
+        "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\Formularios.csproj",
         "packagesPath": "C:\\Users\\Eni\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\obj\\",
+        "outputPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Eni\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -92,8 +98,8 @@
             "framework": "net8.0-windows7.0",
             "targetAlias": "net8.0-windows",
             "projectReferences": {
-              "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Clases\\Clases.csproj": {
-                "projectPath": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Clases\\Clases.csproj"
+              "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\Clases.csproj": {
+                "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\Clases.csproj"
               }
             }
           }

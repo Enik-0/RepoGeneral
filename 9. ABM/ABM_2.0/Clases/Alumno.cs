@@ -2,35 +2,80 @@
 {
     public class Alumno
     {
-        int legajo;
-        string nombre;
-        string apellido;
-        float nota;
+        private int legajo;
+        private string nombre;
+        private string apellido;
+        private float nota;
 
         public Alumno()
+            : this("", "", 0)
         {
+        }
 
+        public Alumno(string nombre, string apellido, float nota)
+        {
+            this.nombre = nombre;
+            this.apellido = apellido;
+            this.nota = nota;
         }
 
         public Alumno(int legajo, string nombre, string apellido, float nota)
+            : this(nombre, apellido, nota)
         {
-            this.Legajo = legajo;
-            this.Nombre = nombre;
-            this.Apellido = apellido;
-            this.Nota = nota;
+            this.legajo = legajo;
         }
 
-        public int Legajo { get => legajo; set => legajo = value; }
-        public string Nombre { get => nombre; set => nombre = value; }
-        public string Apellido { get => apellido; set => apellido = value; }
-        public float Nota { get => nota; set => nota = value; }
+        public int Legajo
+        {
+            get
+            {
+                return legajo;
+            }
+            set
+            {
+                legajo = value;
+            }
+        }
+
+        public string Nombre
+        {
+            get
+            {
+                return nombre;
+            }
+            set
+            {
+                nombre = value;
+            }
+        }
+
+        public string Apellido
+        {
+            get
+            {
+                return apellido;
+            }
+            set
+            {
+                apellido = value;
+            }
+        }
+
+        public float Nota
+        {
+            get
+            {
+                return nota;
+            }
+            set
+            {
+                nota = value;
+            }
+        }
 
         public override string ToString()
         {
-            string datos;
-            datos = $"{Legajo} - {Apellido} - {Nombre} - {Nota}";
-
-            return datos;
+            return $"{legajo} - {apellido} - {nombre} - {nota}";
         }
     }
 }

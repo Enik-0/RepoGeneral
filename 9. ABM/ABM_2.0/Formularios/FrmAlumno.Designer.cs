@@ -2,15 +2,8 @@
 {
     partial class FrmAlumno
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,12 +15,9 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             btnAceptar = new Button();
             btnCancelar = new Button();
             label1 = new Label();
@@ -38,6 +28,8 @@
             label3 = new Label();
             txtNota = new TextBox();
             label4 = new Label();
+            errorProvider1 = new ErrorProvider(components);
+            ((System.ComponentModel.ISupportInitialize)errorProvider1).BeginInit();
             SuspendLayout();
             // 
             // btnAceptar
@@ -45,7 +37,7 @@
             btnAceptar.Location = new Point(38, 189);
             btnAceptar.Name = "btnAceptar";
             btnAceptar.Size = new Size(85, 42);
-            btnAceptar.TabIndex = 0;
+            btnAceptar.TabIndex = 4;
             btnAceptar.Text = "Aceptar";
             btnAceptar.UseVisualStyleBackColor = true;
             btnAceptar.Click += btnAceptar_Click;
@@ -55,7 +47,7 @@
             btnCancelar.Location = new Point(154, 189);
             btnCancelar.Name = "btnCancelar";
             btnCancelar.Size = new Size(80, 42);
-            btnCancelar.TabIndex = 1;
+            btnCancelar.TabIndex = 5;
             btnCancelar.Text = "Cancelar";
             btnCancelar.UseVisualStyleBackColor = true;
             btnCancelar.Click += btnCancelar_Click;
@@ -71,6 +63,7 @@
             // 
             // txtLegajo
             // 
+            txtLegajo.Enabled = false;
             txtLegajo.Location = new Point(113, 11);
             txtLegajo.Name = "txtLegajo";
             txtLegajo.Size = new Size(100, 29);
@@ -81,7 +74,9 @@
             txtNombre.Location = new Point(113, 54);
             txtNombre.Name = "txtNombre";
             txtNombre.Size = new Size(100, 29);
-            txtNombre.TabIndex = 5;
+            txtNombre.TabIndex = 0;
+            txtNombre.Validating += txtNombre_Validating;
+            txtNombre.Validated += txtNombre_Validated;
             // 
             // label2
             // 
@@ -97,7 +92,9 @@
             txtApellido.Location = new Point(113, 93);
             txtApellido.Name = "txtApellido";
             txtApellido.Size = new Size(100, 29);
-            txtApellido.TabIndex = 7;
+            txtApellido.TabIndex = 1;
+            txtApellido.Validating += txtApellido_Validating;
+            txtApellido.Validated += txtApellido_Validated;
             // 
             // label3
             // 
@@ -113,7 +110,9 @@
             txtNota.Location = new Point(113, 139);
             txtNota.Name = "txtNota";
             txtNota.Size = new Size(100, 29);
-            txtNota.TabIndex = 9;
+            txtNota.TabIndex = 2;
+            txtNota.Validating += txtNota_Validating;
+            txtNota.Validated += txtNota_Validated;
             // 
             // label4
             // 
@@ -123,6 +122,10 @@
             label4.Size = new Size(44, 21);
             label4.TabIndex = 8;
             label4.Text = "Nota";
+            // 
+            // errorProvider1
+            // 
+            errorProvider1.ContainerControl = this;
             // 
             // FrmAlumno
             // 
@@ -140,7 +143,9 @@
             Controls.Add(btnCancelar);
             Controls.Add(btnAceptar);
             Name = "FrmAlumno";
-            Text = "FrmAlumno";
+            StartPosition = FormStartPosition.CenterParent;
+            Text = "Alumno";
+            ((System.ComponentModel.ISupportInitialize)errorProvider1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -157,5 +162,6 @@
         private Label label3;
         private TextBox txtNota;
         private Label label4;
+        private ErrorProvider errorProvider1;
     }
 }

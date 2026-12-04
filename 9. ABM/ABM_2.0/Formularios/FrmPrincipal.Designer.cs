@@ -1,16 +1,9 @@
-﻿namespace Formularios
+namespace Formularios
 {
-    partial class Form1
+    partial class FrmPrincipal
     {
-        /// <summary>
-        ///  Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        ///  Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,10 +15,6 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        ///  Required method for Designer support - do not modify
-        ///  the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
             menuStrip1 = new MenuStrip();
@@ -58,15 +47,15 @@
             // cargarToolStripMenuItem
             // 
             cargarToolStripMenuItem.Name = "cargarToolStripMenuItem";
-            cargarToolStripMenuItem.Size = new Size(109, 22);
-            cargarToolStripMenuItem.Text = "Cargar";
+            cargarToolStripMenuItem.Size = new Size(180, 22);
+            cargarToolStripMenuItem.Text = "Cargar alumno";
             cargarToolStripMenuItem.Click += cargarToolStripMenuItem_Click;
             // 
             // listarToolStripMenuItem
             // 
             listarToolStripMenuItem.Name = "listarToolStripMenuItem";
-            listarToolStripMenuItem.Size = new Size(109, 22);
-            listarToolStripMenuItem.Text = "Listar";
+            listarToolStripMenuItem.Size = new Size(180, 22);
+            listarToolStripMenuItem.Text = "Listar alumnos";
             listarToolStripMenuItem.Click += listarToolStripMenuItem_Click;
             // 
             // archivoToolStripMenuItem
@@ -80,17 +69,17 @@
             // 
             guardarToolStripMenuItem.Name = "guardarToolStripMenuItem";
             guardarToolStripMenuItem.Size = new Size(180, 22);
-            guardarToolStripMenuItem.Text = "Guardar";
+            guardarToolStripMenuItem.Text = "Guardar listado en XML";
             guardarToolStripMenuItem.Click += guardarToolStripMenuItem_Click;
             // 
             // abrirToolStripMenuItem
             // 
             abrirToolStripMenuItem.Name = "abrirToolStripMenuItem";
             abrirToolStripMenuItem.Size = new Size(180, 22);
-            abrirToolStripMenuItem.Text = "Abrir";
+            abrirToolStripMenuItem.Text = "Recuperar listado desde XML";
             abrirToolStripMenuItem.Click += abrirToolStripMenuItem_Click;
             // 
-            // Form1
+            // FrmPrincipal
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -98,9 +87,8 @@
             Controls.Add(menuStrip1);
             MainMenuStrip = menuStrip1;
             Margin = new Padding(2);
-            Name = "Form1";
-            Text = "Form1";
-            Load += Form1_Load;
+            Name = "FrmPrincipal";
+            Text = "Sistema de gestion de alumnos";
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
             ResumeLayout(false);

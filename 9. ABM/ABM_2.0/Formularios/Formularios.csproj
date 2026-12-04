@@ -6,6 +6,7 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+    <NoWarn>CS8618;CS8600;CS8603</NoWarn>
   </PropertyGroup>
 
   <ItemGroup>

@@ -558,11 +558,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\Clases\\Clases.csproj",
+      "projectUniqueName": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\Clases\\Clases.csproj",
       "projectName": "Clases",
-      "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\Clases\\Clases.csproj",
+      "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\Clases\\Clases.csproj",
       "packagesPath": "C:\\Users\\Eni\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\Clases\\obj\\",
+      "outputPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\Clases\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Eni\\AppData\\Roaming\\NuGet\\NuGet.Config",

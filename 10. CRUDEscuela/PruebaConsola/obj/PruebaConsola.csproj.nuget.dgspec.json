@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\PruebaConsola\\PruebaConsola.csproj": {}
+    "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\PruebaConsola\\PruebaConsola.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\Clases\\Clases.csproj": {
+    "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\Clases\\Clases.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\Clases\\Clases.csproj",
+        "projectUniqueName": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\Clases\\Clases.csproj",
         "projectName": "Clases",
-        "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\Clases\\Clases.csproj",
+        "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\Clases\\Clases.csproj",
         "packagesPath": "C:\\Users\\Eni\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\Clases\\obj\\",
+        "outputPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\Clases\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Eni\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -347,14 +347,14 @@
         }
       }
     },
-    "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\PruebaConsola\\PruebaConsola.csproj": {
+    "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\PruebaConsola\\PruebaConsola.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\PruebaConsola\\PruebaConsola.csproj",
+        "projectUniqueName": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\PruebaConsola\\PruebaConsola.csproj",
         "projectName": "PruebaConsola",
-        "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\PruebaConsola\\PruebaConsola.csproj",
+        "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\PruebaConsola\\PruebaConsola.csproj",
         "packagesPath": "C:\\Users\\Eni\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\PruebaConsola\\obj\\",
+        "outputPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\PruebaConsola\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Eni\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -372,8 +372,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\Clases\\Clases.csproj": {
-                "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\Clases\\Clases.csproj"
+              "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\Clases\\Clases.csproj": {
+                "projectPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\Clases\\Clases.csproj"
               }
             }
           }

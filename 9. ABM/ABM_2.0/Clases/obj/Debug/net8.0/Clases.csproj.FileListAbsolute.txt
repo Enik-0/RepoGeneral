@@ -32,3 +32,17 @@ C:\Users\Eni\Desktop\ABM-Inicial--main\ABM_2.0\Clases\obj\Debug\net8.0\refint\Cl
 C:\Users\Eni\Desktop\ABM-Inicial--main\ABM_2.0\Clases\obj\Debug\net8.0\Clases.pdb
 C:\Users\Eni\Desktop\ABM-Inicial--main\ABM_2.0\Clases\obj\Debug\net8.0\ref\Clases.dll
 C:\Users\Eni\Desktop\ABM-Inicial--main\ABM_2.0\Clases\obj\Debug\net8.0\Clases.csproj.Up2Date
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\bin\Debug\net8.0\Clases.deps.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\bin\Debug\net8.0\Clases.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\bin\Debug\net8.0\Clases.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\Clases.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\Clases.AssemblyInfoInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\Clases.AssemblyInfo.cs
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\Clases.csproj.CoreCompileInputs.cache
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\Clases.sourcelink.json
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\Clases.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\refint\Clases.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\Clases.pdb
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\ref\Clases.dll
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\Clases.csproj.Up2Date
+C:\Users\Eni\Desktop\CFP\Visual Studio 2022\RepoGeneral\9. ABM\ABM_2.0\Clases\obj\Debug\net8.0\Clases.csproj.AssemblyReference.cache

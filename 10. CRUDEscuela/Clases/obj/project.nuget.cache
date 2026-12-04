@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "WeK/yUQBOEE=",
+  "dgSpecHash": "EkHd1h+F96U=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\CRUDEscuela\\Clases\\Clases.csproj",
+  "projectFilePath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\10. CRUDEscuela\\Clases\\Clases.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Eni\\.nuget\\packages\\bouncycastle.cryptography\\2.6.2\\bouncycastle.cryptography.2.6.2.nupkg.sha512",
     "C:\\Users\\Eni\\.nuget\\packages\\google.protobuf\\3.35.0\\google.protobuf.3.35.0.nupkg.sha512",

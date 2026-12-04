@@ -1,38 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\",
+  "WorkspaceRootPath": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|c:\\users\\eni\\desktop\\abm-inicial--main\\abm_2.0\\formularios\\frmlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|c:\\users\\eni\\desktop\\abm-inicial--main\\abm_2.0\\formularios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|solutionrelative:formularios\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|c:\\users\\eni\\desktop\\abm-inicial--main\\abm_2.0\\formularios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|solutionrelative:formularios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|c:\\users\\eni\\desktop\\abm-inicial--main\\abm_2.0\\formularios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|solutionrelative:formularios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D69FA71C-8B23-4869-A58E-3FB2C0A5B8AC}|Clases\\Clases.csproj|c:\\users\\eni\\desktop\\abm-inicial--main\\abm_2.0\\clases\\serializadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D69FA71C-8B23-4869-A58E-3FB2C0A5B8AC}|Clases\\Clases.csproj|solutionrelative:clases\\serializadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D69FA71C-8B23-4869-A58E-3FB2C0A5B8AC}|Clases\\Clases.csproj|c:\\users\\eni\\desktop\\abm-inicial--main\\abm_2.0\\clases\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D69FA71C-8B23-4869-A58E-3FB2C0A5B8AC}|Clases\\Clases.csproj|solutionrelative:clases\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|c:\\users\\eni\\desktop\\abm-inicial--main\\abm_2.0\\formularios\\frmalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\repogeneral\\9. abm\\abm_2.0\\formularios\\frmalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\formularios\\frmlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\repogeneral\\9. abm\\abm_2.0\\formularios\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\repogeneral\\9. abm\\abm_2.0\\formularios\\frmlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmlista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D69FA71C-8B23-4869-A58E-3FB2C0A5B8AC}|Clases\\Clases.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\repogeneral\\9. abm\\abm_2.0\\clases\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D69FA71C-8B23-4869-A58E-3FB2C0A5B8AC}|Clases\\Clases.csproj|solutionrelative:clases\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D69FA71C-8B23-4869-A58E-3FB2C0A5B8AC}|Clases\\Clases.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\repogeneral\\9. abm\\abm_2.0\\clases\\dataalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D69FA71C-8B23-4869-A58E-3FB2C0A5B8AC}|Clases\\Clases.csproj|solutionrelative:clases\\dataalumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D69FA71C-8B23-4869-A58E-3FB2C0A5B8AC}|Clases\\Clases.csproj|c:\\users\\eni\\desktop\\cfp\\visual studio 2022\\repogeneral\\9. abm\\abm_2.0\\clases\\serializadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D69FA71C-8B23-4869-A58E-3FB2C0A5B8AC}|Clases\\Clases.csproj|solutionrelative:clases\\serializadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,113 +34,89 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Form1.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\Form1.cs",
-              "RelativeDocumentMoniker": "Formularios\\Form1.cs",
-              "ToolTip": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\Form1.cs [Dise\u00F1o]",
-              "RelativeToolTip": "Formularios\\Form1.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T19:26:21.885Z",
-              "EditorCaption": " [Dise\u00F1o]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Serializadora.cs",
-              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Clases\\Serializadora.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\Serializadora.cs",
               "RelativeDocumentMoniker": "Clases\\Serializadora.cs",
-              "ToolTip": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Clases\\Serializadora.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\Serializadora.cs",
               "RelativeToolTip": "Clases\\Serializadora.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T19:08:07.052Z",
+              "WhenOpened": "2026-12-04T19:45:54.835Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Alumno.cs",
-              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Clases\\Alumno.cs",
-              "RelativeDocumentMoniker": "Clases\\Alumno.cs",
-              "ToolTip": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Clases\\Alumno.cs",
-              "RelativeToolTip": "Clases\\Alumno.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "DataAlumno.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\DataAlumno.cs",
+              "RelativeDocumentMoniker": "Clases\\DataAlumno.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\DataAlumno.cs",
+              "RelativeToolTip": "Clases\\DataAlumno.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:24:41.395Z",
+              "WhenOpened": "2026-12-04T19:45:54.194Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\Alumno.cs",
+              "RelativeDocumentMoniker": "Clases\\Alumno.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Clases\\Alumno.cs",
+              "RelativeToolTip": "Clases\\Alumno.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T19:45:53.604Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmAlumno.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\FrmAlumno.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmAlumno.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\FrmAlumno.cs",
+              "RelativeToolTip": "Formularios\\FrmAlumno.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAYwD0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T19:44:03.615Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\Form1.cs",
-              "RelativeDocumentMoniker": "Formularios\\Form1.cs",
-              "ToolTip": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\Form1.cs",
-              "RelativeToolTip": "Formularios\\Form1.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAkwDUAAABxAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:33:46.109Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "FrmAlumno.cs",
-              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\FrmAlumno.cs",
-              "RelativeDocumentMoniker": "Formularios\\FrmAlumno.cs",
-              "ToolTip": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\FrmAlumno.cs",
-              "RelativeToolTip": "Formularios\\FrmAlumno.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAgwB0AAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:28:02.475Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "FrmLista.cs",
-              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\FrmLista.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\FrmLista.cs",
               "RelativeDocumentMoniker": "Formularios\\FrmLista.cs",
-              "ToolTip": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\FrmLista.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\FrmLista.cs",
               "RelativeToolTip": "Formularios\\FrmLista.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAAwBwAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:29:51.036Z",
+              "WhenOpened": "2026-12-04T19:44:02.063Z",
               "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "FrmLista.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\FrmLista.cs",
-              "RelativeDocumentMoniker": "Formularios\\FrmLista.cs",
-              "ToolTip": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\FrmLista.cs [Dise\u00F1o]",
-              "RelativeToolTip": "Formularios\\FrmLista.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:27:20.182Z",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\Program.cs",
-              "RelativeDocumentMoniker": "Formularios\\Program.cs",
-              "ToolTip": "C:\\Users\\Eni\\Desktop\\ABM-Inicial--main\\ABM_2.0\\Formularios\\Program.cs",
-              "RelativeToolTip": "Formularios\\Program.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAAwA0AAAAMAAAAAAAAAA==",
+              "Title": "FrmPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\Eni\\Desktop\\CFP\\Visual Studio 2022\\RepoGeneral\\9. ABM\\ABM_2.0\\Formularios\\FrmPrincipal.cs",
+              "RelativeToolTip": "Formularios\\FrmPrincipal.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T17:24:45.841Z",
+              "WhenOpened": "2026-12-04T19:44:01.179Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
